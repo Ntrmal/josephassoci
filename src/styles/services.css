@@ -1,0 +1,10 @@
+/* ===========================
+   SERVICES PAGE
+   =========================== */
+
+.services-intro {
+  margin-bottom: 1rem;
+  color: #4b5563;
+}
+
+/* can reuse .cards and .card from App.css */
